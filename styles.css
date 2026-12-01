@@ -1114,12 +1114,6 @@ a:focus-visible,button:focus-visible,input:focus-visible {
 }
 
 
-/* -------------------------------------------------------------
-   Historic Monticello-inspired visual layer (student prototype)
-   Based on the official City's seal, historic presentation and
-   civic content; not an official reproduction of its styles.
-   Keep this at the end to override the foundation selectors.
-   ------------------------------------------------------------- */
 :root {
   --navy: #473c30;
   --deep: #2c3029;
@@ -1199,7 +1193,6 @@ body { background:#fbfaf7; }
   .hero::after {background:linear-gradient(90deg,#333d33 15%,#333d33c4 90%);}
 }
 
-/* Official-homepage-informed visual refinements — student redesign, not an official site. */
 :root {
   --navy: #384d3e;
   --deep: #263d36;
