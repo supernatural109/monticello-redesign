@@ -1,0 +1,648 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Student information architecture prototype for City of Monticello, Florida."
+  >
+
+  <title>Home | Monticello IA Prototype</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Accessibility: Skip Link -->
+  <a class="skip-link" href="#main-content">
+    Skip to main content
+  </a>
+
+  <!-- Student Prototype Notice -->
+  <div class="prototype-banner">
+    <span class="banner-dot"></span>
+    TEAM ORANGE STUDENT REDESIGN CONCEPT
+    <span class="banner-separator">·</span>
+    NOT AN OFFICIAL CITY WEBSITE
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+
+    <!-- Utility Bar -->
+    <div class="utility-line container">
+
+      <span>
+        Monticello, Florida
+        <span class="utility-divider">|</span>
+        The Heart of the Keystone County
+      </span>
+
+      <a href="index.html#contact">
+        Contact &amp; Help
+        <span aria-hidden="true">↗</span>
+      </a>
+
+    </div>
+
+    <!-- City Branding -->
+    <div class="brand-row container">
+
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="Monticello prototype home"
+      >
+
+        <span class="brand-seal" aria-hidden="true">
+
+          <!-- Official City Seal -->
+          <img
+            src="https://cityofmonticello.us/images/logos_mi/C_53_Monticello_City_Seal_1352756831_4578.png"
+            alt=""
+            loading="eager"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='block'"
+          >
+
+          <!-- Fallback Seal -->
+          <svg viewBox="0 0 72 72" fill="none">
+
+            <circle
+              cx="36"
+              cy="36"
+              r="32"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+
+            <path
+              d="M13 49h46M20 46V28l16-10 16 10v18M26 46V31h20v15M32 46V36h8v10M16 52h40"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+            <path
+              d="M24 28h24"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+
+          </svg>
+
+        </span>
+
+        <span class="brand-text">
+          <strong>City of Monticello</strong>
+          <small>Florida · A Place to Call Home</small>
+        </span>
+
+      </a>
+
+      <a class="header-action" href="permits.html">
+        Explore permits
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </div>
+
+    <!-- Global Navigation -->
+    <div class="nav-wrap">
+
+      <div class="container nav-container">
+
+        <!-- Mobile Menu Button -->
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          ☰ <span>Menu</span>
+        </button>
+
+        <nav
+          id="primary-nav"
+          class="primary-nav"
+          aria-label="Main navigation"
+        >
+
+          <a class="nav-link" href="index.html">
+            Home
+          </a>
+
+          <a class="nav-link" href="index.html#services">
+            City Services
+          </a>
+
+          <a class="nav-link" href="index.html#meetings">
+            Government &amp; Meetings
+          </a>
+
+          <a class="nav-link" href="permits.html">
+            Permits &amp; Development
+          </a>
+
+          <a class="nav-link" href="index.html#community">
+            Community &amp; Visitors
+          </a>
+
+          <a class="nav-link" href="index.html#business">
+            Business &amp; Vendors
+          </a>
+
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+      <!-- Historic Monticello Photograph -->
+      <div class="hero-decoration" aria-hidden="true">
+
+        <img
+          src="https://cityofmonticello.us/images/slideshow_mi/mi_53_MOnticello_Historic_sign_slide_1352901615_5686.jpg"
+          alt=""
+          loading="eager"
+          onerror="this.style.display='none'"
+        >
+
+      </div>
+
+      <!-- Hero Content -->
+      <div class="container hero-inner">
+
+        <p class="eyebrow light">
+          Welcome to Historic Monticello
+        </p>
+
+        <h1>
+          The Heart of the<br>
+          Keystone County
+        </h1>
+
+        <p class="hero-description">
+          Discover municipal services, local government
+          information, and the next steps for your projects
+          in historic Monticello.
+        </p>
+
+        <a href="permits.html" class="button button-white">
+          Explore permits &amp; development
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Quick Links & City Services -->
+    <section
+      class="shortcuts container"
+      aria-labelledby="quick-title"
+    >
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">How may we help?</p>
+          <h2 id="quick-title">
+            Quick links &amp; city services
+          </h2>
+        </div>
+
+        <p>
+          Get to common tasks without navigating
+          through departments.
+        </p>
+
+      </div>
+
+      <div class="shortcut-grid">
+
+        <!-- Utility Bill -->
+        <a class="shortcut-card" href="#services">
+
+          <span class="shortcut-icon">$</span>
+
+          <strong>Pay Utility Bill</strong>
+          <small>Water and sewer payments</small>
+
+          <span class="card-arrow" aria-hidden="true">↗</span>
+
+        </a>
+
+        <!-- Report a Problem -->
+        <a class="shortcut-card" href="#report">
+
+          <span class="shortcut-icon">!</span>
+
+          <strong>Report a Problem</strong>
+          <small>Service issues and assistance</small>
+
+          <span class="card-arrow" aria-hidden="true">↗</span>
+
+        </a>
+
+        <!-- Apply for a Permit -->
+        <a
+          class="shortcut-card featured"
+          href="permits.html"
+        >
+
+          <span class="shortcut-icon">▤</span>
+
+          <strong>Apply for a Permit</strong>
+          <small>Start your building project</small>
+
+          <span class="card-arrow" aria-hidden="true">↗</span>
+
+        </a>
+
+        <!-- Meeting Agendas -->
+        <a class="shortcut-card" href="#meetings">
+
+          <span class="shortcut-icon">▦</span>
+
+          <strong>Meeting Agendas</strong>
+          <small>Council meetings and records</small>
+
+          <span class="card-arrow" aria-hidden="true">↗</span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Civic Welcome Section -->
+    <section
+      class="civic-welcome"
+      aria-labelledby="civic-heading"
+    >
+
+      <div class="container civic-welcome-grid">
+
+        <!-- Welcome Content -->
+        <div>
+
+          <p class="eyebrow">
+            Welcome to the City of Monticello
+          </p>
+
+          <h2 id="civic-heading">
+            A place to call home
+          </h2>
+
+          <p>
+            Founded in 1827, Monticello celebrates its
+            historic character, shared community values,
+            and thoughtful growth. This student redesign
+            keeps that identity while making everyday City
+            information easier to locate.
+          </p>
+
+        </div>
+
+        <!-- Community Information -->
+        <aside class="civic-community">
+
+          <h3>Community information</h3>
+
+          <a
+            href="https://www.cityofmonticello.us/news-and-notices"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            City news and notices
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="https://www.cityofmonticello.us/calendar-of-events"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Community calendar
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <p>
+            Links open the official City website;
+            this prototype is for IA demonstration.
+          </p>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+    <!-- Homeowner Feature -->
+    <section class="feature-section">
+
+      <div class="container feature-grid">
+
+        <!-- Feature Description -->
+        <div>
+
+          <p class="eyebrow">For homeowners</p>
+
+          <h2>
+            Planning a home improvement?
+          </h2>
+
+          <p>
+            Learn what to prepare for a home addition,
+            understand where City review ends and County
+            permitting begins, and see your next step clearly.
+          </p>
+
+          <a
+            href="residential.html"
+            class="button button-navy"
+          >
+            View the residential permit guide
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+        <!-- Permit Journey Preview -->
+        <div class="step-preview">
+
+          <div class="preview-title">
+            Your permit journey
+          </div>
+
+          <!-- Step 1 -->
+          <div class="mini-step">
+
+            <span>01</span>
+
+            <div>
+              <strong>Prepare your documents</strong>
+              <small>Review residential requirements</small>
+            </div>
+
+          </div>
+
+          <!-- Step 2 -->
+          <div class="mini-step">
+
+            <span>02</span>
+
+            <div>
+              <strong>City development review</strong>
+              <small>Understand local approval</small>
+            </div>
+
+          </div>
+
+          <!-- Step 3 -->
+          <div class="mini-step">
+
+            <span>03</span>
+
+            <div>
+              <strong>County permits &amp; inspections</strong>
+              <small>Continue with Jefferson County</small>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Browse by Topic -->
+    <section
+      class="container section-space"
+      aria-labelledby="browse-title"
+    >
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">Find information</p>
+          <h2 id="browse-title">Browse by topic</h2>
+        </div>
+
+      </div>
+
+      <div class="topic-grid">
+
+        <!-- City Services -->
+        <article id="services" class="topic-card">
+
+          <span class="topic-index">01</span>
+
+          <h3>City Services</h3>
+
+          <p>
+            Water and sewer utilities, rates,
+            resident services, and general assistance.
+          </p>
+
+          <p class="mini-links">
+            <a href="#services">Pay Utility Bill</a>
+            <a href="#report">Report a Problem</a>
+          </p>
+
+          <div class="prototype-note">
+            Prototype preview: official payment
+            processing is not connected.
+          </div>
+
+        </article>
+
+        <!-- Government & Meetings -->
+        <article id="meetings" class="topic-card">
+
+          <span class="topic-index">02</span>
+
+          <h3>Government &amp; Meetings</h3>
+
+          <p>
+            Agendas, council meetings, minutes,
+            and public records.
+          </p>
+
+          <div class="prototype-note">
+            Section represented for navigation demonstration.
+          </div>
+
+        </article>
+
+        <!-- Community & Visitors -->
+        <article id="community" class="topic-card">
+
+          <span class="topic-index">03</span>
+
+          <h3>Community &amp; Visitors</h3>
+
+          <p>
+            Community places, events, parks,
+            and visitor resources.
+          </p>
+
+          <div class="prototype-note">
+            Section represented for navigation demonstration.
+          </div>
+
+        </article>
+
+        <!-- Business & Vendors -->
+        <article id="business" class="topic-card">
+
+          <span class="topic-index">04</span>
+
+          <h3>Business &amp; Vendors</h3>
+
+          <p>
+            Business information, vendor resources,
+            and purchasing information.
+          </p>
+
+          <div class="prototype-note">
+            Section represented for navigation demonstration.
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- Report a Problem -->
+      <div class="support-strip" id="report">
+
+        <div>
+
+          <h3>
+            Need help with a City service?
+          </h3>
+
+          <p>
+            The complete service request system
+            is outside this student prototype.
+          </p>
+
+        </div>
+
+        <span class="tag">
+          Navigation concept only
+        </span>
+
+      </div>
+
+      <!-- Contact & Assistance -->
+      <div class="support-strip" id="contact">
+
+        <div>
+
+          <h3>Contact &amp; assistance</h3>
+
+          <p>
+            Refer to the official City website for
+            verified contact details and urgent
+            service information.
+          </p>
+
+        </div>
+
+        <a
+          class="text-link"
+          href="https://cityofmonticello.us/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Official City website ↗
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+
+    <div class="container footer-grid">
+
+      <!-- Prototype Description -->
+      <div>
+
+        <div class="footer-brand">
+          City of Monticello
+          <span>— Student Prototype</span>
+        </div>
+
+        <p>
+          This educational demonstration presents Team Orange's
+          proposed information architecture. It does not accept
+          payments, permit applications, or official requests.
+        </p>
+
+      </div>
+
+      <!-- Prototype Navigation -->
+      <div>
+
+        <strong>Explore the prototype</strong>
+
+        <a href="index.html">Homepage</a>
+        <a href="permits.html">Permits &amp; Development</a>
+        <a href="residential.html">Residential Permit Guide</a>
+
+      </div>
+
+      <!-- Project Information -->
+      <div>
+
+        <strong>Project information</strong>
+
+        <p>
+          Team Orange · Group 3<br>
+          LIS 3793 · Fall 2026
+        </p>
+
+        <p>
+          Original city website:
+          <a
+            href="https://cityofmonticello.us/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            cityofmonticello.us ↗
+          </a>
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      Student redesign concept · Not affiliated with
+      or endorsed by the City of Monticello
+    </div>
+
+  </footer>
+
+</body>
+</html>
