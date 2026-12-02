@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Student information architecture prototype for City of Monticello, Florida." name="description"/>
+  <title>
+   Pay Utility Bill &amp; Autopay | Monticello IA Prototype
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+  <div class="prototype-banner">
+   <span class="banner-dot">
+   </span>
+   TEAM ORANGE STUDENT REDESIGN CONCEPT
+   <span class="banner-separator">
+    &middot;
+   </span>
+   NOT AN OFFICIAL CITY WEBSITE
+  </div>
+  <header class="site-header">
+   <div class="utility-line container">
+    <span>
+     Monticello, Florida
+     <span class="utility-divider">
+      |
+     </span>
+     The Heart of the Keystone County
+    </span>
+    <a href="index.html#contact">
+     Contact &amp; Help
+     <span aria-hidden="true">
+      &nearrow;
+     </span>
+    </a>
+   </div>
+   <div class="brand-row container">
+    <a aria-label="Monticello prototype home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-seal">
+      <img alt="" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" src="https://cityofmonticello.us/images/logos_mi/C_53_Monticello_City_Seal_1352756831_4578.png"/>
+      <svg fill="none" viewbox="0 0 72 72">
+       <circle cx="36" cy="36" r="32" stroke="currentColor" stroke-width="1.5">
+       </circle>
+       <path d="M13 49h46M20 46V28l16-10 16 10v18M26 46V31h20v15M32 46V36h8v10M16 52h40" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+       </path>
+       <path d="M24 28h24" stroke="currentColor" stroke-width="1.5">
+       </path>
+      </svg>
+     </span>
+     <span class="brand-text">
+      <strong>
+       City of Monticello
+      </strong>
+      <small>
+       Florida &middot; A Place to Call Home
+      </small>
+     </span>
+    </a>
+    <a class="header-action" href="permits.html">
+     Explore permits
+     <span aria-hidden="true">
+      &rarr;
+     </span>
+    </a>
+   </div>
+   <div class="nav-wrap">
+    <div class="container nav-container">
+     <button aria-controls="primary-nav" aria-expanded="false" class="menu-toggle" type="button">
+      ☰
+      <span>
+       Menu
+      </span>
+     </button>
+     <nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+      <a class="nav-link" href="index.html">
+       Home
+      </a>
+      <a aria-current="page" class="nav-link active" href="utility.html">
+       City Services
+      </a>
+      <a class="nav-link" href="meetings.html">
+       Government &amp; Meetings
+      </a>
+      <a class="nav-link" href="permits.html">
+       Permits &amp; Development
+      </a>
+      <a class="nav-link" href="index.html#community">
+       Community &amp; Visitors
+      </a>
+      <a class="nav-link" href="index.html#business">
+       Business &amp; Vendors
+      </a>
+     </nav>
+    </div>
+   </div>
+  </header>
+  <main id="main-content">
+   <section class="page-intro">
+    <div class="container">
+     <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="index.html">
+       Home
+      </a>
+      <span>
+       &rsaquo;
+      </span>
+      <strong>
+       Utility Payments
+      </strong>
+     </nav>
+     <p class="eyebrow">
+      City Services / Water &amp; Sewer
+     </p>
+     <h1>
+      Pay your water &amp; sewer utility bill
+     </h1>
+     <p>
+      Find payment options and automatic-payment information without guessing which bills this page covers.
+     </p>
+    </div>
+   </section>
+   <section aria-labelledby="utility-task-title" class="container section-space">
+    <div class="task-overview">
+     <div>
+      <p class="eyebrow">
+       Resident task / Activity 12
+      </p>
+      <h2 id="utility-task-title">
+       Water &amp; sewer payments
+      </h2>
+      <p>
+       Choose how you want to pay. Automatic payment instructions have their own clearly labeled section.
+      </p>
+     </div>
+     <div class="task-note">
+      STUDENT DEMO
+      <br/>
+      <small>
+       No personal information or payments collected
+      </small>
+     </div>
+    </div>
+    <div class="method-grid">
+     <article class="method-card">
+      <span aria-hidden="true" class="method-icon">
+       ▣
+      </span>
+      <h3>
+       Pay online
+      </h3>
+      <p>
+       Review the City&rsquo;s official online payment information. This prototype does not accept transactions.
+      </p>
+      <a class="text-link" href="https://cityofmonticello.us/pay-your-bill" rel="noopener noreferrer" target="_blank">
+       Official payment instructions &nearrow;
+      </a>
+     </article>
+     <article class="method-card featured-method" id="autopay">
+      <span class="pill">
+       Activity 12 priority
+      </span>
+      <h3>
+       Automatic payments (Autopay)
+      </h3>
+      <p>
+       Looking for recurring water/sewer payments? Start here instead of searching through the other payment methods.
+      </p>
+      <a class="button button-navy" href="#setup">
+       How to set up autopay &darr;
+      </a>
+     </article>
+     <article class="method-card">
+      <span aria-hidden="true" class="method-icon">
+       ⌂
+      </span>
+      <h3>
+       Other payment methods
+      </h3>
+      <p>
+       Check official instructions for payment by mail, phone, or in person. Availability and procedures must be verified with the City.
+      </p>
+      <a class="text-link" href="https://cityofmonticello.us/pay-your-bill" rel="noopener noreferrer" target="_blank">
+       Verify options &nearrow;
+      </a>
+     </article>
+    </div>
+    <div class="information-panel" id="setup">
+     <p class="eyebrow">
+      Automatic payments
+     </p>
+     <h2>
+      Set up recurring utility payments
+     </h2>
+     <p>
+      This is a navigation guide, not an enrollment form. The City&rsquo;s official payment page is the authoritative source for eligibility, authorization forms, account details, and current procedures.
+     </p>
+     <ol class="setup-steps">
+      <li>
+       <strong>
+        Identify your water/sewer account.
+       </strong>
+       <span>
+        Use the account information specified by the City.
+       </span>
+      </li>
+      <li>
+       <strong>
+        Open the City&rsquo;s official payment instructions.
+       </strong>
+       <span>
+        Locate the automatic-payment enrollment section or contact information.
+       </span>
+      </li>
+      <li>
+       <strong>
+        Follow the City&rsquo;s enrollment procedure.
+       </strong>
+       <span>
+        Submit any required authorization directly to the City&mdash;not through this prototype.
+       </span>
+      </li>
+     </ol>
+     <a class="button button-navy" href="https://cityofmonticello.us/pay-your-bill" rel="noopener noreferrer" target="_blank">
+      Go to official City payment information &nearrow;
+     </a>
+     <div class="notice">
+      <strong>
+       Important
+      </strong>
+      <p>
+       Do not enter bank or credit card information on this student website. Specific autopay enrollment steps must be confirmed with the City.
+      </p>
+     </div>
+    </div>
+    <div class="end-state">
+     <span class="end-check">
+      &checkmark;
+     </span>
+     <div>
+      <strong>
+       Task path complete
+      </strong>
+      <p>
+       From the homepage, you found the dedicated water/sewer utility page and the automatic-payments section. No enrollment or payment was made.
+      </p>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <div>
+     <div class="footer-brand">
+      City of Monticello
+      <span>
+       &mdash; Student Prototype
+      </span>
+     </div>
+     <p>
+      This educational demonstration presents Team Orange's proposed information architecture. It does not accept payments, permit applications, or official requests.
+     </p>
+    </div>
+    <div>
+     <strong>
+      Explore the prototype
+     </strong>
+     <a href="index.html">
+      Homepage
+     </a>
+     <a href="permits.html">
+      Permits &amp; Development
+     </a>
+     <a href="residential.html">
+      Residential Permit Guide
+     </a>
+     <a href="utility.html">
+      Utility Bill &amp; Autopay
+     </a>
+     <a href="meetings.html">
+      Meeting Calendar &amp; Agendas
+     </a>
+     <a href="utility.html">
+      Utility Bill &amp; Autopay
+     </a>
+     <a href="meetings.html">
+      Meeting Calendar &amp; Agendas
+     </a>
+    </div>
+    <div>
+     <strong>
+      Project information
+     </strong>
+     <p>
+      Team Orange &middot; Group 3
+      <br/>
+      LIS 3793 &middot; Fall 2026
+     </p>
+     <p>
+      Original city website:
+      <a href="https://cityofmonticello.us/" rel="noopener noreferrer" target="_blank">
+       cityofmonticello.us &nearrow;
+      </a>
+     </p>
+    </div>
+   </div>
+   <div class="container footer-bottom">
+    Student redesign concept &middot; Not affiliated with or endorsed by the City of Monticello
+   </div>
+  </footer>
+ </body>
+</html>
