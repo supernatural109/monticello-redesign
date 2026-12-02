@@ -1,627 +1,395 @@
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <meta
-    name="description"
-    content="Student information architecture prototype for City of Monticello, Florida."
-  >
-
-  <title>Residential Permit Guide | Monticello IA Prototype</title>
-
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-</head>
-
-<body>
-
-  
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Student information architecture prototype for City of Monticello, Florida." name="description"/>
+  <title>
+   Residential Permit Guide | Monticello IA Prototype
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
   <a class="skip-link" href="#main-content">
-    Skip to main content
+   Skip to main content
   </a>
-
-  
   <div class="prototype-banner">
-    <span class="banner-dot"></span>
-    TEAM ORANGE STUDENT REDESIGN CONCEPT
-    <span class="banner-separator">·</span>
-    NOT AN OFFICIAL CITY WEBSITE
+   <span class="banner-dot">
+   </span>
+   TEAM ORANGE STUDENT REDESIGN CONCEPT
+   <span class="banner-separator">
+    &middot;
+   </span>
+   NOT AN OFFICIAL CITY WEBSITE
   </div>
-
-  <!-- Site Header -->
   <header class="site-header">
-
-    <!-- Utility Bar -->
-    <div class="utility-line container">
-
+   <div class="utility-line container">
+    <span>
+     Monticello, Florida
+     <span class="utility-divider">
+      |
+     </span>
+     The Heart of the Keystone County
+    </span>
+    <a href="index.html#contact">
+     Contact &amp; Help
+     <span aria-hidden="true">
+      &nearrow;
+     </span>
+    </a>
+   </div>
+   <div class="brand-row container">
+    <a aria-label="Monticello prototype home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-seal">
+      <img alt="" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" src="https://cityofmonticello.us/images/logos_mi/C_53_Monticello_City_Seal_1352756831_4578.png"/>
+      <svg fill="none" viewbox="0 0 72 72">
+       <circle cx="36" cy="36" r="32" stroke="currentColor" stroke-width="1.5">
+       </circle>
+       <path d="M13 49h46M20 46V28l16-10 16 10v18M26 46V31h20v15M32 46V36h8v10M16 52h40" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+       </path>
+       <path d="M24 28h24" stroke="currentColor" stroke-width="1.5">
+       </path>
+      </svg>
+     </span>
+     <span class="brand-text">
+      <strong>
+       City of Monticello
+      </strong>
+      <small>
+       Florida &middot; A Place to Call Home
+      </small>
+     </span>
+    </a>
+    <a class="header-action" href="permits.html">
+     Explore permits
+     <span aria-hidden="true">
+      &rarr;
+     </span>
+    </a>
+   </div>
+   <div class="nav-wrap">
+    <div class="container nav-container">
+     <button aria-controls="primary-nav" aria-expanded="false" class="menu-toggle" type="button">
+      ☰
       <span>
-        Monticello, Florida
-        <span class="utility-divider">|</span>
-        The Heart of the Keystone County
+       Menu
       </span>
-
-      <a href="index.html#contact">
-        Contact &amp; Help
-        <span aria-hidden="true">↗</span>
+     </button>
+     <nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+      <a class="nav-link" href="index.html">
+       Home
       </a>
-
-    </div>
-
-    <!-- City Branding -->
-    <div class="brand-row container">
-
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="Monticello prototype home"
-      >
-
-        <span class="brand-seal" aria-hidden="true">
-
-          <!-- Official City Seal -->
-          <img
-            src="https://cityofmonticello.us/images/logos_mi/C_53_Monticello_City_Seal_1352756831_4578.png"
-            alt=""
-            loading="eager"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='block'"
-          >
-
-          <!-- Fallback Seal -->
-          <svg viewBox="0 0 72 72" fill="none">
-
-            <circle
-              cx="36"
-              cy="36"
-              r="32"
-              stroke="currentColor"
-              stroke-width="1.5"
-            />
-
-            <path
-              d="M13 49h46M20 46V28l16-10 16 10v18M26 46V31h20v15M32 46V36h8v10M16 52h40"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-
-            <path
-              d="M24 28h24"
-              stroke="currentColor"
-              stroke-width="1.5"
-            />
-
-          </svg>
-
-        </span>
-
-        <span class="brand-text">
-          <strong>City of Monticello</strong>
-          <small>Florida · A Place to Call Home</small>
-        </span>
-
+      <a class="nav-link" href="utility.html">
+       City Services
       </a>
-
-      <a class="header-action" href="permits.html">
-        Explore permits
-        <span aria-hidden="true">→</span>
+      <a class="nav-link" href="meetings.html">
+       Government &amp; Meetings
       </a>
-
+      <a aria-current="page" class="nav-link active" href="permits.html">
+       Permits &amp; Development
+      </a>
+      <a class="nav-link" href="index.html#community">
+       Community &amp; Visitors
+      </a>
+      <a class="nav-link" href="index.html#business">
+       Business &amp; Vendors
+      </a>
+     </nav>
     </div>
-
-    <!-- Global Navigation -->
-    <div class="nav-wrap">
-
-      <div class="container nav-container">
-
-        <!-- Mobile Menu Button -->
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-nav"
-        >
-          ☰ <span>Menu</span>
-        </button>
-
-        <nav
-          id="primary-nav"
-          class="primary-nav"
-          aria-label="Main navigation"
-        >
-
-          <a class="nav-link" href="index.html">
-            Home
-          </a>
-
-          <a class="nav-link" href="index.html#services">
-            City Services
-          </a>
-
-          <a class="nav-link" href="index.html#meetings">
-            Government &amp; Meetings
-          </a>
-
-          <a
-            class="nav-link active"
-            href="permits.html"
-            aria-current="page"
-          >
-            Permits &amp; Development
-          </a>
-
-          <a class="nav-link" href="index.html#community">
-            Community &amp; Visitors
-          </a>
-
-          <a class="nav-link" href="index.html#business">
-            Business &amp; Vendors
-          </a>
-
-        </nav>
-
-      </div>
-
-    </div>
-
+   </div>
   </header>
-
-  <!-- Main Content -->
   <main id="main-content">
-
-    <!-- Page Introduction -->
-    <section class="page-intro">
-
-      <div class="container">
-
-        <!-- Breadcrumb Navigation -->
-        <div class="breadcrumbs">
-
-          <a href="index.html">
-            Home
-          </a>
-
-          <span>›</span>
-
-          <a href="permits.html">
-            Permits &amp; Development
-          </a>
-
-          <span>›</span>
-
-          <strong>
-            Building Permits &amp; Inspections
-          </strong>
-
-        </div>
-
-        <p class="eyebrow">
-          Building Permits &amp; Inspections
-        </p>
-
-        <h1>
-          Residential permit guide
-        </h1>
-
-        <p>
-          Adding a room or making changes to your home?
-          Start with the information you need and follow
-          the steps in the right order.
-        </p>
-
-      </div>
-
-    </section>
-
-    <!-- Residential Permit Content -->
-    <div class="container detail-layout">
-
-      <!-- Page Navigation -->
-      <aside class="side-nav" aria-label="On this page">
-
-        <div class="side-nav-title">
-          On this page
-        </div>
-
-        <a href="#start">
-          Start here
-        </a>
-
-        <a href="#documents">
-          What to prepare
-        </a>
-
-        <a href="#process">
-          Approval process
-        </a>
-
-        <a href="#next">
-          Next steps and links
-        </a>
-
-        <div class="side-help">
-          Not sure where to begin?<br>
-          <a href="#start">Review the overview →</a>
-        </div>
-
-      </aside>
-
-      <!-- Main Article -->
-      <div class="article-column">
-
-        <!-- Section 1: Start Here -->
-        <section id="start" class="content-section">
-
-          <div class="section-kicker">
-            For homeowners
-          </div>
-
-          <h2>
-            Start here: adding a room to your home
-          </h2>
-
-          <p>
-            This guide illustrates where to find the main
-            information for a residential addition, and how
-            to distinguish City review from Jefferson County
-            permitting.
-          </p>
-
-          <!-- Important Notice -->
-          <div class="notice">
-
-            <strong>
-              Before starting construction
-            </strong>
-
-            <p>
-              Confirm the applicable requirements with the
-              responsible government agency. This student
-              prototype is not an official permit application
-              or a substitute for current City or County
-              instructions.
-            </p>
-
-          </div>
-
-          <a class="button button-navy" href="#documents">
-            See what to prepare
-            <span aria-hidden="true">↓</span>
-          </a>
-
-        </section>
-
-        <!-- Section 2: Required Documents -->
-        <section id="documents" class="content-section">
-
-          <p class="eyebrow">Step 1</p>
-
-          <h2>
-            Review residential permit requirements
-          </h2>
-
-          <p>
-            Use this preparation checklist to identify the
-            types of information you may need to discuss
-            with the City. Exact documentation depends on
-            the project and must be verified with officials.
-          </p>
-
-          <!-- Preparation Checklist -->
-          <div class="checklist">
-
-            <label>
-              <input type="checkbox">
-              <span>
-                Describe your proposed addition and its intended use
-              </span>
-            </label>
-
-            <label>
-              <input type="checkbox">
-              <span>
-                Gather the property address and basic project details
-              </span>
-            </label>
-
-            <label>
-              <input type="checkbox">
-              <span>
-                Check what plans, surveys, or site information
-                the City requires
-              </span>
-            </label>
-
-            <label>
-              <input type="checkbox">
-              <span>
-                Ask whether zoning or historic-design review applies
-              </span>
-            </label>
-
-          </div>
-
-          <p class="subtle-info">
-            Checklist progress is stored only in this
-            open browser session for demonstration.
-          </p>
-
-        </section>
-
-        <!-- Section 3: Approval Process -->
-        <section id="process" class="content-section">
-
-          <p class="eyebrow">Steps 2–3</p>
-
-          <h2>
-            Understand the approval sequence
-          </h2>
-
-          <div class="process-timeline">
-
-            <!-- Step 01: City Requirements -->
-            <div class="process-step">
-
-              <span class="process-number">01</span>
-
-              <div>
-
-                <span class="owner-label city">
-                  City of Monticello
-                </span>
-
-                <h3>
-                  Confirm City development requirements
-                </h3>
-
-                <p>
-                  Review the proposed work and determine
-                  whether development approval, zoning
-                  review, or additional local review is necessary.
-                </p>
-
-              </div>
-
-            </div>
-
-            <!-- Step 02: City Review -->
-            <div class="process-step">
-
-              <span class="process-number">02</span>
-
-              <div>
-
-                <span class="owner-label city">
-                  City of Monticello
-                </span>
-
-                <h3>
-                  Complete applicable City review
-                </h3>
-
-                <p>
-                  Obtain required City development approval
-                  before proceeding to the County permitting
-                  stage, when applicable.
-                </p>
-
-              </div>
-
-            </div>
-
-            <!-- Step 03: County Permits -->
-            <div class="process-step">
-
-              <span class="process-number">03</span>
-
-              <div>
-
-                <span class="owner-label county">
-                  Jefferson County
-                </span>
-
-                <h3>
-                  Building permit and inspections
-                </h3>
-
-                <p>
-                  Continue with the County agency for building
-                  permit and inspection requirements. Verify
-                  the current application and scheduling
-                  instructions directly with the County.
-                </p>
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </section>
-
-        <!-- Section 4: Next Steps -->
-        <section id="next" class="content-section">
-
-          <p class="eyebrow">
-            Finish your research
-          </p>
-
-          <h2>
-            Your next steps
-          </h2>
-
-          <!-- Verify City Requirements -->
-          <div class="next-card">
-
-            <strong>
-              1. Verify City requirements
-            </strong>
-
-            <p>
-              Use the official City website to confirm current
-              planning and development requirements.
-            </p>
-
-            <a
-              href="https://www.cityofmonticello.us/building-permits-and-inspections"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View the City's official permits page ↗
-            </a>
-
-          </div>
-
-          <!-- County Permit Information -->
-          <div class="next-card">
-
-            <strong>
-              2. Find County permit and inspection information
-            </strong>
-
-            <p>
-              Jefferson County handles the building permit
-              and inspection stage. Use its official government
-              information to confirm the current office
-              and procedure.
-            </p>
-
-            <span class="prototype-note">
-              External County destination intentionally not
-              wired into this demo; verify the precise current
-              page before deployment.
-            </span>
-
-          </div>
-
-          <!-- Related Information -->
-          <div class="next-card">
-
-            <strong>
-              3. Review other related information
-            </strong>
-
-            <p>
-              Planning, zoning, and possible development fees
-              are grouped under the permits category.
-            </p>
-
-            <a href="permits.html">
-              Return to Permits &amp; Development →
-            </a>
-
-          </div>
-
-          <!-- Task Completion Notice -->
-          <div class="end-state">
-
-            <span class="end-check">✓</span>
-
-            <div>
-
-              <strong>
-                Research path complete
-              </strong>
-
-              <p>
-                You now know the expected sequence and which
-                agency to contact next. No permit has been
-                applied for or issued through this prototype.
-              </p>
-
-            </div>
-
-          </div>
-
-        </section>
-
-      </div>
-
+   <section class="page-intro">
+    <div class="container">
+     <div class="breadcrumbs">
+      <a href="index.html">
+       Home
+      </a>
+      <span>
+       &rsaquo;
+      </span>
+      <a href="permits.html">
+       Permits &amp; Development
+      </a>
+      <span>
+       &rsaquo;
+      </span>
+      <strong>
+       Building Permits &amp; Inspections
+      </strong>
+     </div>
+     <p class="eyebrow">
+      Building Permits &amp; Inspections
+     </p>
+     <h1>
+      Residential permit guide
+     </h1>
+     <p>
+      Adding a room or making changes to your home? Start with the information you need and follow the steps in the right order.
+     </p>
     </div>
-
-  </main>
-
-  <!-- Site Footer -->
-  <footer class="site-footer">
-
-    <div class="container footer-grid">
-
-      <!-- Prototype Description -->
-      <div>
-
-        <div class="footer-brand">
+   </section>
+   <div class="container detail-layout">
+    <aside aria-label="On this page" class="side-nav">
+     <div class="side-nav-title">
+      On this page
+     </div>
+     <a href="#start">
+      Start here
+     </a>
+     <a href="#documents">
+      What to prepare
+     </a>
+     <a href="#process">
+      Approval process
+     </a>
+     <a href="#next">
+      Next steps and links
+     </a>
+     <div class="side-help">
+      Not sure where to begin?
+      <br/>
+      <a href="#start">
+       Review the overview &rarr;
+      </a>
+     </div>
+    </aside>
+    <div class="article-column">
+     <section class="content-section" id="start">
+      <div class="section-kicker">
+       For homeowners
+      </div>
+      <h2>
+       Start here: adding a room to your home
+      </h2>
+      <p>
+       This guide illustrates where to find the main information for a residential addition, and how to distinguish City review from Jefferson County permitting.
+      </p>
+      <div class="notice">
+       <strong>
+        Before starting construction
+       </strong>
+       <p>
+        Confirm the applicable requirements with the responsible government agency. This student prototype is not an official permit application or a substitute for current City or County instructions.
+       </p>
+      </div>
+      <a class="button button-navy" href="#documents">
+       See what to prepare
+       <span aria-hidden="true">
+        &darr;
+       </span>
+      </a>
+     </section>
+     <section class="content-section" id="documents">
+      <p class="eyebrow">
+       Step 1
+      </p>
+      <h2>
+       Review residential permit requirements
+      </h2>
+      <p>
+       Use this preparation checklist to identify the types of information you may need to discuss with the City. Exact documentation depends on the project and must be verified with officials.
+      </p>
+      <div class="checklist">
+       <label>
+        <input type="checkbox"/>
+        <span>
+         Describe your proposed addition and its intended use
+        </span>
+       </label>
+       <label>
+        <input type="checkbox"/>
+        <span>
+         Gather the property address and basic project details
+        </span>
+       </label>
+       <label>
+        <input type="checkbox"/>
+        <span>
+         Check what plans, surveys, or site information the City requires
+        </span>
+       </label>
+       <label>
+        <input type="checkbox"/>
+        <span>
+         Ask whether zoning or historic-design review applies
+        </span>
+       </label>
+      </div>
+      <p class="subtle-info">
+       Checklist progress is stored only in this open browser session for demonstration.
+      </p>
+     </section>
+     <section class="content-section" id="process">
+      <p class="eyebrow">
+       Steps 2&ndash;3
+      </p>
+      <h2>
+       Understand the approval sequence
+      </h2>
+      <div class="process-timeline">
+       <div class="process-step">
+        <span class="process-number">
+         01
+        </span>
+        <div>
+         <span class="owner-label city">
           City of Monticello
-          <span>— Student Prototype</span>
+         </span>
+         <h3>
+          Confirm City development requirements
+         </h3>
+         <p>
+          Review the proposed work and determine whether development approval, zoning review, or additional local review is necessary.
+         </p>
         </div>
-
-        <p>
-          This educational demonstration presents Team Orange's
-          proposed information architecture. It does not accept
-          payments, permit applications, or official requests.
-        </p>
-
+       </div>
+       <div class="process-step">
+        <span class="process-number">
+         02
+        </span>
+        <div>
+         <span class="owner-label city">
+          City of Monticello
+         </span>
+         <h3>
+          Complete applicable City review
+         </h3>
+         <p>
+          Obtain required City development approval before proceeding to the County permitting stage, when applicable.
+         </p>
+        </div>
+       </div>
+       <div class="process-step">
+        <span class="process-number">
+         03
+        </span>
+        <div>
+         <span class="owner-label county">
+          Jefferson County
+         </span>
+         <h3>
+          Building permit and inspections
+         </h3>
+         <p>
+          Continue with the County agency for building permit and inspection requirements. Verify the current application and scheduling instructions directly with the County.
+         </p>
+        </div>
+       </div>
       </div>
-
-      <!-- Prototype Navigation -->
-      <div>
-
+     </section>
+     <section class="content-section" id="next">
+      <p class="eyebrow">
+       Finish your research
+      </p>
+      <h2>
+       Your next steps
+      </h2>
+      <div class="next-card">
+       <strong>
+        1. Verify City requirements
+       </strong>
+       <p>
+        Use the official City website to confirm current planning and development requirements.
+       </p>
+       <a href="https://www.cityofmonticello.us/building-permits-and-inspections" rel="noopener noreferrer" target="_blank">
+        View the City's official permits page &nearrow;
+       </a>
+      </div>
+      <div class="next-card">
+       <strong>
+        2. Find County permit and inspection information
+       </strong>
+       <p>
+        Jefferson County handles the building permit and inspection stage. Use its official government information to confirm the current office and procedure.
+       </p>
+       <span class="prototype-note">
+        External County destination intentionally not wired into this demo; verify the precise current page before deployment.
+       </span>
+      </div>
+      <div class="next-card">
+       <strong>
+        3. Review other related information
+       </strong>
+       <p>
+        Planning, zoning, and possible development fees are grouped under the permits category.
+       </p>
+       <a href="permits.html">
+        Return to Permits &amp; Development &rarr;
+       </a>
+      </div>
+      <div class="end-state">
+       <span class="end-check">
+        &checkmark;
+       </span>
+       <div>
         <strong>
-          Explore the prototype
+         Research path complete
         </strong>
-
-        <a href="index.html">
-          Homepage
-        </a>
-
-        <a href="permits.html">
-          Permits &amp; Development
-        </a>
-
-        <a href="residential.html">
-          Residential Permit Guide
-        </a>
-
-      </div>
-
-      <!-- Project Information -->
-      <div>
-
-        <strong>
-          Project information
-        </strong>
-
         <p>
-          Team Orange · Group 3<br>
-          LIS 3793 · Fall 2026
+         You now know the expected sequence and which agency to contact next. No permit has been applied for or issued through this prototype.
         </p>
-
-        <p>
-          Original city website:
-
-          <a
-            href="https://cityofmonticello.us/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            cityofmonticello.us ↗
-          </a>
-        </p>
-
+       </div>
       </div>
-
+     </section>
     </div>
-
-    
-    <div class="container footer-bottom">
-      Student redesign concept · Not affiliated with or
-      endorsed by the City of Monticello
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <div>
+     <div class="footer-brand">
+      City of Monticello
+      <span>
+       &mdash; Student Prototype
+      </span>
+     </div>
+     <p>
+      This educational demonstration presents Team Orange's proposed information architecture. It does not accept payments, permit applications, or official requests.
+     </p>
     </div>
-
+    <div>
+     <strong>
+      Explore the prototype
+     </strong>
+     <a href="index.html">
+      Homepage
+     </a>
+     <a href="permits.html">
+      Permits &amp; Development
+     </a>
+     <a href="residential.html">
+      Residential Permit Guide
+     </a>
+     <a href="utility.html">
+      Utility Bill &amp; Autopay
+     </a>
+     <a href="meetings.html">
+      Meeting Calendar &amp; Agendas
+     </a>
+    </div>
+    <div>
+     <strong>
+      Project information
+     </strong>
+     <p>
+      Team Orange &middot; Group 3
+      <br/>
+      LIS 3793 &middot; Fall 2026
+     </p>
+     <p>
+      Original city website:
+      <a href="https://cityofmonticello.us/" rel="noopener noreferrer" target="_blank">
+       cityofmonticello.us &nearrow;
+      </a>
+     </p>
+    </div>
+   </div>
+   <div class="container footer-bottom">
+    Student redesign concept &middot; Not affiliated with or endorsed by the City of Monticello
+   </div>
   </footer>
-
-</body>
+ </body>
 </html>
